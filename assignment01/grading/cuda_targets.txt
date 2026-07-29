@@ -1,0 +1,14 @@
+# 自动评测的 CUDA 编译目标（相对 cuda/ 目录，不带 .cu）与权重。
+# 判定标准：编译成功且运行退出码为 0 即通过（common.h 的约定：退出码只表达正确性）。
+# 压轴题 2.9 saxpy 不在此列，由 grade_cuda.sh 走 judge_saxpy.sh 单独处理（权重 3，按测试点给部分分）。
+m0_env/02_device_query 1
+m2_first_kernel/01_vector_add 1
+m2_first_kernel/02_vector_add_um 1
+m2_first_kernel/03_bug_launch 1
+m2_first_kernel/04_matrix_add 1
+m2_first_kernel/05_grid_stride 1
+m3_simt/03_reduce 2
+m4_memory/01_stencil 1
+m4_memory/02_constant_coeff 1
+m4_memory/03_histogram 1
+m4_memory/04_histogram_priv 1

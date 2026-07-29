@@ -1,0 +1,5 @@
+# 传给评测 pytest 的额外参数（每行一个）。
+# 选做题不计入自动评分：1.6 simt_sim、7.8 triton softmax、Bonus matmul。
+--ignore=tests/test_simt_sim.py
+--ignore=tests/test_softmax.py
+--ignore=tests/test_matmul_triton.py
