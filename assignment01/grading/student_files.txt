@@ -1,0 +1,24 @@
+# 评测时从学生提交中取用的文件白名单（相对 assignment01 根目录）。
+# 白名单之外的文件（tests/、conftest.py、Makefile、judge_saxpy.sh 等）
+# 一律使用官方版本，学生的改动不生效。
+kernels/vector_add.py
+kernels/fused_op.py
+kernels/simt_sim.py
+kernels/softmax.py
+kernels/matmul_triton.py
+kernels/tilelang_scale_add.py
+kernels/tilelang_copy2d.py
+kernels/tilelang_matmul.py
+kernels/tilelang_softmax.py
+cuda/m0_env/02_device_query.cu
+cuda/m2_first_kernel/01_vector_add.cu
+cuda/m2_first_kernel/02_vector_add_um.cu
+cuda/m2_first_kernel/03_bug_launch.cu
+cuda/m2_first_kernel/04_matrix_add.cu
+cuda/m2_first_kernel/05_grid_stride.cu
+cuda/m2_first_kernel/saxpy.cu
+cuda/m3_simt/03_reduce.cu
+cuda/m4_memory/01_stencil.cu
+cuda/m4_memory/02_constant_coeff.cu
+cuda/m4_memory/03_histogram.cu
+cuda/m4_memory/04_histogram_priv.cu
