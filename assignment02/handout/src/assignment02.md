@@ -19,7 +19,7 @@ M2 的判测纯 host，无卡可判；M3、M4、M5 需要 B300。本作业统一
 `-gencode` 而不用 `-arch=sm_XXXa` 简写，原因见 `assignment02/README.md`，Makefile 已经配好。
 
 实验纪律:所有性能数字都在自己占满的卡上测；测前测后
-`nvidia-smi --query-compute-apps=pid，name --format=csv` 查有没有别的
+`nvidia-smi --query-compute-apps=pid,name --format=csv` 查有没有别的
 进程占卡；可能 hang 的程序套 `timeout -k 5 <秒数>`(判测脚本已带)。
 
 AI政策:必做题沿用仓库根目录 `CLAUDE.md`——AI 可以帮你理解、
